@@ -94,7 +94,7 @@ sudo systemctl start neighborhood-rhythm-collector.service
 The Pi self-updates from GitHub releases. **Do not manually copy files** unless
 testing — the update pipeline handles deployment.
 ```bash
-# 1. edit code locally (~/neighborhood-rhythm or ~/projects/neighborhood-rhythm)
+# 1. edit code locally (~/_projects/neighborhood-rhythm)
 # 2. commit + push
 git add -A && git commit -m "..." && git push
 # 3. tag a release — the Pi picks it up within 5 min
@@ -206,7 +206,7 @@ device that randomizes, advertises briefly, or sleeps during the sweep.
 
 ## Repo
 - GitHub: `siropkin/neighborhood-rhythm` (public — no secrets; DB/tokens/OUI cache gitignored)
-- Local clones: `~/neighborhood-rhythm` (dev) and `~/projects/neighborhood-rhythm` (clean clone)
+- Local clone: `~/_projects/neighborhood-rhythm` (the only one on the Mac; GitHub `siropkin/neighborhood-rhythm` is the source of truth)
 - `config_local.py` (gitignored) holds the peer token for multi-Pi sync.
 
 ## When extending
